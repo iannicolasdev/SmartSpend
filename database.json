@@ -1,0 +1,25 @@
+{
+    "metas": {
+        "Lazer": 100,
+        "Comida": 200,
+        "Academia": 50,
+        "Estudo": 150
+    },
+    "gastos": [
+        {
+            "nome": "Fut",
+            "valor": 20.0,
+            "categoria": "Lazer"
+        },
+        {
+            "nome": "BK",
+            "valor": 50.0,
+            "categoria": "Comida"
+        },
+        {
+            "nome": "Parcela da academia",
+            "valor": 60.0,
+            "categoria": "Academia"
+        }
+    ]
+}
